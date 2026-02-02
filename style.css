@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap');
+
+:root {
+  --green-dark: #1f3d2b;
+  --green-light: #5c8a64;
+  --cream: #f4f1ec;
+  --brown: #6b4f3f;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background: var(--cream);
+  color: var(--green-dark);
+  line-height: 1.6;
+}
+
+.site-header {
+  background: linear-gradient(135deg, var(--green-dark), var(--green-light));
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+}
+
+.about {
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.flowers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.flower {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.flower img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.flower h3 {
+  font-family: 'Playfair Display', serif;
+  padding: 1rem 1rem 0.5rem;
+}
+
+.flower p {
+  padding: 0 1rem 1.5rem;
+}
+
+.site-footer {
+  background: var(--brown);
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
